@@ -4,7 +4,7 @@
 
 **Parametric CAD Reconstruction from Multi-View Vector Drawings**
 
-[Installation](#installation) · [Dataset](#dataset) · [Training](#training) · [Evaluation](#evaluation)
+[Dataset](#dataset) · [Training](#training) · [Evaluation](#evaluation)
 
 </div>
 
